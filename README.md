@@ -1,5 +1,7 @@
 # Grimoire
 
+![Grimoire, carved arcane lettering with violet and emerald accents](assets/Grimoire_Banner.png)
+
 Mageworks Studio's collection of reusable, agent-ready game development skills. Choose what a project requires, rather than loading every skill globally.
 
 ## Skills
