@@ -1,0 +1,23 @@
+# Grimoire
+
+Mageworks Studio's collection of reusable, agent-ready game development skills. Choose what a project requires, rather than loading every skill globally.
+
+## Skills
+
+| Skill | Purpose |
+|---|---|
+| [Game Design Principles](skills/game-design-principles/SKILL.md) | Design and plan mechanics using twenty adaptable design lenses. |
+| [Game Design Evaluation](skills/game-design-evaluation/SKILL.md) | Evidence-based review using a [20-principle evaluation matrix](skills/game-design-evaluation/references/evaluation_matrix.md), separate adherence, coverage and confidence. |
+| [Game Audit: Fun Factor](skills/game-audit-fun-factor/SKILL.md) | Diagnose gameplay loops and propose or test improvements using the Four Keys to Fun. |
+
+## Use
+
+Read the selected SKILL.md and its references directly, or copy the complete skill directory into a project's agent skill directory (for Codex, .agents/skills). Preserve relative references. Ask the agent to use the selected skill and specify the scope, desired experience and whether implementation is authorized. Review skills do not grant edit or publication permission. No need to globally install this library.
+
+## Credits
+
+The design and evaluation skills draw on [Game Mechanics That Make Games Fun](https://x.com/gognaa/status/2137959034422776174) by @gognaa. The fun-factor skill draws on [The Foundation of Fun](https://whatisfun.keegabit.dev/) and Nicole Lazzaro's Four Keys to Fun. Grimoire's original skill synthesis and scoring rubric are by Mageworks Studio. External materials are not included or relicensed.
+
+## License
+
+MIT for Grimoire's original content; see LICENSE.
