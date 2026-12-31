@@ -13,6 +13,7 @@ Mageworks Studio's collection of reusable, agent-ready game development skills. 
 | [Game Audit: Fun Factor](skills/game-audit-fun-factor/SKILL.md) | Diagnose gameplay loops and propose or test improvements using the Four Keys to Fun. |
 | [Game Production Quality](skills/game-production-quality/SKILL.md) | Evidence-led production polish, asset workflow, visual quality and target-hardware performance. |
 | [Game Combat Feel](skills/game-combat-feel/SKILL.md) | Design and audit responsive, legible combat timing, contact and impact. |
+| [Game Release Readiness](skills/game-release-readiness/SKILL.md) | Evidence-led development and release checks across design, QA, marketing, scope and production workflow. |
 
 ## Use
 
@@ -20,7 +21,7 @@ Read the selected SKILL.md and its references directly, or copy the complete ski
 
 ## Credits
 
-The design and evaluation skills draw on [Game Mechanics That Make Games Fun](https://x.com/gognaa/status/2137959034422776174) by @gognaa. The fun-factor skill draws on [The Foundation of Fun](https://whatisfun.keegabit.dev/) and Nicole Lazzaro's Four Keys to Fun. The production-quality skill draws on [game development tips by @TokenGremlin](https://x.com/TokenGremlin/status/2138359839491580193). The combat-feel skill draws on [Combat Design Field Notes shared by @Jessica74087045](https://x.com/Jessica74087045/status/2138085409858994182). Grimoire's original skill synthesis and scoring rubric are by Mageworks Studio. External materials are not included or relicensed.
+The design and evaluation skills draw on [Game Mechanics That Make Games Fun](https://x.com/gognaa/status/2137959034422776174) by @gognaa. The fun-factor skill draws on [The Foundation of Fun](https://whatisfun.keegabit.dev/) and Nicole Lazzaro's Four Keys to Fun. The production-quality skill draws on [game development tips by @TokenGremlin](https://x.com/TokenGremlin/status/2138359839491580193). The combat-feel skill draws on [Combat Design Field Notes shared by @Jessica74087045](https://x.com/Jessica74087045/status/2138085409858994182). The release-readiness skill draws on [50 checks for game developers](https://davidnorman.dev/game-checks/) by David Norman. Grimoire's original skill synthesis and scoring rubric are by Mageworks Studio. External materials are not included or relicensed.
 
 ## License
 
