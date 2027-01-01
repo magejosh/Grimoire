@@ -12,6 +12,8 @@ Make the world feel coherent, tangible and intentionally art-directed within the
 - Capture comparable baseline views and frame-time/memory measurements where available. Identify the first concrete visual problem (e.g. floating props, tiled terrain, dead eyes, flat water or illegible silhouettes). Do not infer quality from source files alone.
 - Read [visual-techniques.md](references/visual-techniques.md) for relevant techniques, implementation tradeoffs and lower-cost fallback options. Prefer a coherent art-direction fix over stacking unrelated effects.
 
+- For stylized 3D, retrieve a targeted [lighting and shader recipe](references/stylized-shader-recipes.md) by symptom (plastic shading, floating props, grass, outlines, water foam, flat magic glow, unreadable values or empty air).
+
 ## Apply a layered approach
 
 1. Start with geometry scale, silhouettes, credible normal direction, small intentional edge treatment and contact. Preserve required dimensions, interactive geometry, collision and navigation.

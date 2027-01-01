@@ -21,6 +21,8 @@ Read [combat-techniques.md](references/combat-techniques.md) to select the relev
 - For large crowds, cap or aggregate local effects, audio voices and camera impulses; preserve visibility of high-priority threats and important player actions. Do not stall the simulation because many agents landed hits.
 - Keep effect intensity controllable, avoid rapid/high-contrast repeated flashes, and convey required outcome information using additional non-color/non-audio cues. Keep reduced-motion and reduced-effects versions clear.
 
+- If hits lack weight, [KyLove's impact reference (card 08)](https://x.com/Kong_Hank/status/2138581990542868943/photo/8) illustrates a contact-local brief flash and direction-aligned streaks. Treat its suggested 40–60 ms pause as a presentation-only tuning candidate, never an automatic simulation freeze. Avoid flash repetition and camera disruption; keep readable alternatives.
+
 ## Deliver and verify
 
 1. Produce a concrete baseline: exact scenario, inputs, action timeline, resolved outcome, rendered footage or screenshots when useful, frame-time distribution, audio evidence as applicable.
