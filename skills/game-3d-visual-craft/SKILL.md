@@ -14,6 +14,8 @@ Make the world feel coherent, tangible and intentionally art-directed within the
 
 - For stylized 3D, retrieve a targeted [lighting and shader recipe](references/stylized-shader-recipes.md) by symptom (plastic shading, floating props, grass, outlines, water foam, flat magic glow, unreadable values or empty air).
 
+- For a focused hybrid lighting, dynamic reflection, exposure continuity or film-shot problem, use the cinematic-lighting skill when available.
+
 ## Apply a layered approach
 
 1. Start with geometry scale, silhouettes, credible normal direction, small intentional edge treatment and contact. Preserve required dimensions, interactive geometry, collision and navigation.

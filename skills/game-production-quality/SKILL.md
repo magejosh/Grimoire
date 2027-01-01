@@ -12,6 +12,8 @@ Help the game look, sound and feel intentional on its target hardware. Work with
 2. Capture a matched baseline: comparable camera/path and state; representative movement, interactions and asset density; relevant CPU/GPU frame-time distribution (include the slow tail), memory, loading and delivery size. Establish audio and visual evidence as appropriate. Use the platform's profiler; avoid masking stalls by relying on an averaged FPS or a single still.
 3. Select the production lenses in [production-lenses.md](references/production-lenses.md) that address observed weaknesses. Respect stylization, 2D/3D requirements, hardware, budgets and deliberate simplicity. Make missing evidence explicit. Set measurable budgets from the project/device; make recommendations proportionate to player impact and practical cost.
 
+For focused acoustic or state-responsive audio problems, use spatial-sound-design when available; for complex baked/dynamic lighting tradeoffs, use cinematic-lighting.
+
 ## Plan and deliver
 
 - Choose the smallest cohesive fix that addresses each diagnosed quality problem while preserving all agreed outcomes. Explain why the issue matters in the actual game, what changes, and how it will be proven. Existing working tools and assets come first.
