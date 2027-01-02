@@ -1,0 +1,36 @@
+# Camera recipes
+
+Choose a recipe by the intended viewer experience. Each entry names a practical adjustment, a diagnostic and a visual acceptance check. Lens numbers are examples, expressed as full-frame equivalents unless the project specifies a different gate; use measured framing in the actual engine or camera. These are adaptable controls for film, virtual cameras and generated imagery.
+
+| ID | Intent and technique | Setup | Check / avoid |
+| --- | --- | --- | --- |
+| 01 | Emphasize distant scale with compressed perspective | Back away from the subject, then lengthen the lens to recover its on-screen size; align a distant mountain or celestial object behind it. A 200mm equivalent is a possible starting point. | Relative background grows while the foreground subject retains size. Cropping or zooming without moving the camera does not alter relative perspective. |
+| 02 | Make a small subject imposing with a low angle | Lower the camera toward floor level, aim upward, use a wide view and keep the face readable. Try 10–20cm above the floor and 20mm equivalent when scene scale permits. | Upright subject feels taller, feet/face retain clarity, no excessive wide-angle face distortion. Reserve the viewpoint for meaningful beats. |
+| 03 | Suggest enormous scale beyond the frame | Approach until the object exceeds two or more frame edges; retain a distinct feature and a smaller known-scale object. | Viewer recognizes the large subject and its scale; do not lose all identifying cues. |
+| 04 | Lead the eye to the subject or destination | Align repeating lines, road geometry, corridor or pier toward the intended focal point. | Lines support the destination rather than an irrelevant point or empty space. |
+| 05 | Emphasize vertical extent | Aim straight up from between tall structures; wide FOV emphasizes convergence. A small sky subject can complete the composition. | Strong upward perspective with clear focal destination; avoid accidental tilt or empty center without purpose. |
+| 06 | Double a subject through reflection | Shoot from low over calm water, include both subject and reflected shape; use gentle ripples if appropriate. | Both silhouettes and waterline read, with no clipped reflection or false mirror effect. |
+| 07 | Frame the subject through an opening | Move behind window, gate or arch; balance darker or softer foreground edges against subject beyond it. | Opening guides attention and does not compete, intersect or hide subject. |
+| 08 | Express silhouette or separation via backlight | Align camera toward motivated bright background or low sun, retain sky exposure, use a clean pose and optional rim. | Shape is legible; avoid indistinguishable overlapping limbs or clipped highlights. With cinematic-lighting, expose intentionally. |
+| 09 | Share a character's viewpoint | Place camera behind and slightly beside shoulder; focus on what they see, with foreground head/shoulder soft if appropriate. | Eyeline leads to the target; foreground does not block crucial action. |
+| 10 | Convey expanse with sky-dominant framing | Tilt or reframe so sky occupies most of image; retain ground and selectively arranged depth cues. | Horizon placement supports scale and intent; avoid an accidental evenly split frame. |
+| 11 | Exaggerate nearby action | Place wide camera near an extended hand or prop, preserve the character's face and useful depth of field. | Foreground appears large with the expected perspective, identity stays clear. Do not apply as a conventional portrait. |
+| 12 | Clarify spatial layout from directly above | Aim normal to a table or ground plane, square relevant geometry to frame; side light can articulate height. | No accidental skew; objects remain distinct and readable. |
+| 13 | Show motion toward a destination | Leave more room ahead of a moving or looking subject; maintain that relationship while tracking. | Subject does not crowd the leading edge; direction remains understandable across cuts. |
+| 14 | Make instability intentional with camera roll | Rotate around optical axis for a specific unsettling beat; use modest degrees and maintain readable action. | Contrast makes the roll purposeful; avoid persistent roll, motion discomfort or routine gameplay confusion. |
+| 15 | Create foreground depth and parallax | Place a nearby branch, post, rope or edge of a structure near outer frame; use occlusion and focus with restraint. | Foreground and background show depth without obstructing the main subject during movement. |
+| 16 | Create order or formal scale with centered symmetry | Align to architectural axis, level camera and place focal subject on centerline; preserve intended mirrored framing. | Symmetry looks intentional; adjust or use an offset if near-symmetry feels accidental. |
+| 17 | Convey vulnerability through high-angle contrast | Look down past a dominant foreground figure toward a smaller subject; retain open space and clear light around smaller figure. | Both subjects and the relationship remain readable without occluding the smaller one. |
+| 18 | Convey intimacy or emotional detail | Move close enough for face or eyes to dominate, retaining focus; optionally use a motivated eye/glass reflection. | Relevant expression is clear and geography is already established when needed; no unintentional identity deformation. |
+| 19 | Use an off-center subject to give weight to context | Place subject near a third and preserve active negative space for gaze, mood, or future action. | Empty area has purpose; subject does not appear crowded against an edge. |
+| 20 | Convey solitude or landscape scale with extreme wide view | Pull back until character is small against a clean environment, with a distinct silhouette and simple competing details. | Viewer finds subject and understands intended vastness; avoid losing them in visual noise. |
+
+## Movement and continuity
+
+These composition recipes can be fixed shots or camera-move endpoints. For a dolly or tracking shot, specify path, framing constraint, target orientation and movement motivation. Use world-space camera transforms rather than fake zoom if perspective should change. For a rack focus, define near/far focus targets and timing; keep the subject of interest clear. A cut from an establishing shot to a close detail can communicate more than a continuous move if geography has been established.
+
+## Generative prompt example (original)
+
+For a mountain discovery, retain the character, their clothing, the terrain and the daylight from the reference. Compose a wide perspective with the traveler small against an open sky and a distant mountain on the opposite third. Begin static, then ease the camera forward along the path only as the traveler stops. Keep the character's outline distinct and avoid an unrelated lens change, sudden cuts or shifting landmarks.
+
+Source inspiration: [@0xclayo's camera-tricks cards](https://x.com/0xclayo/status/2139119777423708246). All implementation guidance and examples synthesized by Mageworks Studio. The original cards remain with the source.
